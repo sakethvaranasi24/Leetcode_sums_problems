@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1211-queries-quality-and-percentage](https://github.com/sakethvaranasi24/Leetcode_sums_problems/tree/master/1211-queries-quality-and-percentage) |
 | [1251-average-selling-price](https://github.com/sakethvaranasi24/Leetcode_sums_problems/tree/master/1251-average-selling-price) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sakethvaranasi24/Leetcode_sums_problems/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [1527-patients-with-a-condition](https://github.com/sakethvaranasi24/Leetcode_sums_problems/tree/master/1527-patients-with-a-condition) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/sakethvaranasi24/Leetcode_sums_problems/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1633-percentage-of-users-attended-a-contest](https://github.com/sakethvaranasi24/Leetcode_sums_problems/tree/master/1633-percentage-of-users-attended-a-contest) |
 | [1667-fix-names-in-a-table](https://github.com/sakethvaranasi24/Leetcode_sums_problems/tree/master/1667-fix-names-in-a-table) |
